@@ -58,7 +58,13 @@ When I'm not working, I like exploring new technologies and building small proje
 
 ### ⚙️ Frameworks & Libraries
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,git,github](https://skillicons.dev/icons?i=fastapi,git,github)" />   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/LangGraph-2E8B57?style=for-the-badge](https://img.shields.io/badge/LangGraph-2E8B57?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,git,github](https://skillicons.dev/icons?i=fastapi,git,github)" />
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/LangGraph-2E8B57?style=for-the-badge](https://img.shields.io/badge/LangGraph-2E8B57?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
+\</p>
 
 ### 🗄️ Databases & Vector Stores
 
@@ -136,20 +142,7 @@ Oriental College of Technology, Bhopal
 
 ## 📫 Let's Connect!
 
-\<p>
-&#x20; \<a href="[https://www.linkedin.com/in/vishakha-pathak/](https://www.linkedin.com/in/vishakha-pathak/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/VishakhaPathak98](https://github.com/VishakhaPathak98)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:vishakhapathak98\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.kaggle.com/vishakhapathak98](https://www.kaggle.com/vishakhapathak98)">
-&#x20;   \<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p>   \<a href="[https://www.linkedin.com/in/vishakha-pathak/](https://www.linkedin.com/in/vishakha-pathak/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/VishakhaPathak98](https://github.com/VishakhaPathak98)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:vishakhapathak98\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a>   \<a href="[https://www.kaggle.com/vishakhapathak98](https://www.kaggle.com/vishakhapathak98)">     \<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />   \</a> \</p>
 
 ---
 
